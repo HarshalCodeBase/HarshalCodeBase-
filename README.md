@@ -1,5 +1,4 @@
 # HarshalCodeBase-
-Here's the full README. Click the copy button on the block, then paste it into `README.md` on GitHub.
 
 ```markdown
 <p align="center">
